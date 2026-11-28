@@ -1,4 +1,4 @@
-﻿package com.rinconsur.backend.model;
+package com.rinconsur.backend.model;
 
 import jakarta.persistence.*;
 

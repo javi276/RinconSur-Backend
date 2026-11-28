@@ -1,4 +1,4 @@
-﻿package com.rinconsur.backend.repository;
+package com.rinconsur.backend.repository;
 
 import com.rinconsur.backend.model.Registro;
 import org.springframework.data.jpa.repository.JpaRepository;

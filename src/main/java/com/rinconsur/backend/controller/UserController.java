@@ -1,4 +1,4 @@
-﻿package com.rinconsur.backend.controller;
+package com.rinconsur.backend.controller;
 
 import com.rinconsur.backend.model.User;
 import com.rinconsur.backend.repository.UserRepository;

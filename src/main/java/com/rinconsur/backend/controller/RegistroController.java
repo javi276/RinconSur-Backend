@@ -1,4 +1,4 @@
-﻿package com.rinconsur.backend.controller;
+package com.rinconsur.backend.controller;
 
 import com.rinconsur.backend.model.Registro;
 import com.rinconsur.backend.repository.RegistroRepository;
